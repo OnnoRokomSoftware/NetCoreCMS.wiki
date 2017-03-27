@@ -1,5 +1,5 @@
 # Alpha
----
+
 The software is still under active development and not ready for consumption by anyone. 
 
 ## Goals
@@ -9,15 +9,15 @@ Validate all the core components of NetCoreCMS work together to enable module de
 ### Fully or partially implemented
 
 - [x] Framework
-- [] Setup
+- [ ] Setup
 - [x] Dependency injection
-- [] Navigation
-  - [] Front-end menu
-  - [] Admin menu
-- [] Authentication & Authorization
+- [ ] Navigation
+  - [ ] Front-end menu
+  - [ ] Admin menu
+- [ ] Authentication & Authorization
 - [x] Modules support
 - [x] Theme
   - [x] Front-end theme
   - [x] Admin theme
-- [x] SEO friendly URL support
+- [ ] SEO friendly URL support
 
