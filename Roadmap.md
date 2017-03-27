@@ -9,7 +9,6 @@ Validate all the core components of NetCoreCMS work together to enable module de
 ### Fully or partially implemented
 
 - [x] Framework
-- [ ] Setup
 - [x] Dependency injection
 - [ ] Navigation
   - [ ] Front-end menu
@@ -19,5 +18,6 @@ Validate all the core components of NetCoreCMS work together to enable module de
 - [x] Theme
   - [x] Front-end theme
   - [x] Admin theme
+- [ ] Setup
 - [ ] SEO friendly URL support
 
