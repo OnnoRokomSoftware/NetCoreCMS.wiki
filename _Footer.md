@@ -1,1 +1,1 @@
-developed by [xonaki.com](http://xonaki.com)
+developed by [TecRT.com](http://tecrt.com)
