@@ -10,14 +10,20 @@ Validate all the core components of NetCoreCMS work together to enable module de
 
 - [x] Framework
 - [x] Dependency injection
-- [ ] Navigation
-  - [ ] Front-end menu
+- [x] Navigation
+  - [x] Front-end menu
   - [ ] Admin menu
-- [ ] Authentication & Authorization
-- [x] Modules support
+- [x] Authentication & Authorization
+- [ ] Modules
+  - [x] Modules support
+  - [ ] Module Install
+  - [ ] Blog Module
+  - [ ] Notice Module
+- [ ] Media Management
 - [x] Theme
   - [x] Front-end theme
   - [x] Admin theme
-- [ ] Setup
-- [ ] SEO friendly URL support
+- [ ] Theme Install
+- [x] Setup
+- [x] SEO friendly URL support
 
