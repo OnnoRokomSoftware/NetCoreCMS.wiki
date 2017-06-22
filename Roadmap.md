@@ -20,10 +20,10 @@ Validate all the core components of NetCoreCMS work together to enable module de
   - [ ] Blog Module
   - [ ] Notice Module
 - [ ] Media Management
-- [x] Theme
+- [ ] Theme
   - [x] Front-end theme
   - [x] Admin theme
-- [ ] Theme Install
+  - [ ] Theme Install
 - [x] Setup
 - [x] SEO friendly URL support
 
