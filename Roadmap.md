@@ -23,7 +23,7 @@ Validate all the core components of NetCoreCMS work together to enable module de
   - [ ] Module Upload
   - [x] Module Install
   - [ ] Blog Module
-  - [ ] Notice Module
+  - [x] Notice Module
 - [ ] Theme
   - [x] Front-end theme
   - [x] Admin theme
