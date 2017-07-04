@@ -1,1 +1,1 @@
-developed by [TecRT.com](http://tecrt.com)
+developed by [NetCoreCMS.com](#)
