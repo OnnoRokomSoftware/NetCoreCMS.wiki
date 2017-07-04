@@ -1,1 +1,1 @@
-developed by [NetCoreCMS.com](#)
+developed by [NetCoreCMS](#)
