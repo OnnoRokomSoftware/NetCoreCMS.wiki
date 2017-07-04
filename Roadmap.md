@@ -18,17 +18,22 @@ Validate all the core components of NetCoreCMS work together to enable module de
   - [x] Image Management
   - [ ] Image Edit
   - [X] File Management
+- [ ] Core Modules
+  - [x] CMS Module
+  - [ ] Blog Module
 - [ ] Modules
   - [x] Modules support
   - [ ] Module Upload
   - [x] Module Install
   - [ ] Blog Module
   - [x] Notice Module
+  - [ ] Module Gallery
 - [ ] Theme
   - [x] Front-end theme
   - [x] Admin theme
   - [ ] Theme Upload
   - [x] Theme Install
+  - [ ] Theme Gallery
 - [x] Setup
 - [x] SEO friendly URL support
 
