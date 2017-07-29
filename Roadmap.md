@@ -25,7 +25,7 @@ Validate all the core components of NetCoreCMS work together to enable module de
   - [x] Modules support
   - [ ] Module Upload
   - [x] Module Install
-  - [ ] Blog Module
+  - [x] Image Slider Module
   - [x] Notice Module
   - [ ] Module Gallery
 - [ ] Theme
