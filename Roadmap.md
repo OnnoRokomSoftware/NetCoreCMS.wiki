@@ -21,7 +21,6 @@ Validate all the core components of NetCoreCMS work together to enable module de
 - [ ] Core Modules
   - [x] CMS Module
     - [x] Widget system
-    - [x] Menu management
   - [x] Blog Module
 - [ ] Modules
   - [x] Modules support
