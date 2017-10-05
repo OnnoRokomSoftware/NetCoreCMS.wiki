@@ -32,6 +32,7 @@ Validate all the core components of NetCoreCMS work together to enable module de
   - [ ] Module Gallery
 - [ ] Theme
   - [x] Front-end theme
+    - [x] Theme settings
     - [x] Theme skinning
   - [x] Admin theme
   - [ ] Theme Upload
